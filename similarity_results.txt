@@ -1,0 +1,22 @@
+Cosine Similarity Results (CBOW)
+
+Query word: marine
+survey	0.4992
+records	0.4045
+coastal	0.3789
+studiesa	0.3248
+dissolved	0.2677
+
+Query word: salinity
+dissolved	0.7982
+density	0.5762
+records	0.5361
+coastal	0.5114
+oxygen	0.4824
+
+Query word: temperature
+surface	0.8262
+sea	0.7011
+plankton	0.5556
+blooms	0.4997
+changes	0.4790
